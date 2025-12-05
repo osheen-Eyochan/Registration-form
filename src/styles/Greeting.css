@@ -1,0 +1,28 @@
+/* src/style.css */
+
+/* h1 {
+  color: rgb(13, 1, 1);
+  font-style: italic;
+  text-align: center;
+  text-decoration: rgb(123, 0, 255);
+} */
+
+
+p{
+    color: greenyellow;
+    background-color: black;
+     text-align: center;
+     font-size: 40px;
+}
+
+.image-container {
+    display: flex;          /* use flexbox */
+  justify-content: center;
+  align-items: center;     /* vertical center if needed */
+  height: 50vh;           /* full viewport height (optional) */
+}
+
+.image-container img {
+  max-width: 100%;         /* responsive */
+  height: 50%;
+}

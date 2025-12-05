@@ -1,0 +1,70 @@
+/* === FULL PAGE BACKGROUND === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #958c06, #097307);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === FORM CONTAINER === */
+form {
+  background: #ffffff;
+  width: 400px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* === TITLE === */
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* === LABELS === */
+label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* === INPUTS === */
+input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #d1d1d1;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+input:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 6px rgba(233, 206, 2, 0.3);
+}
+
+/* === BUTTON === */
+button {
+  background: #9eb1d2;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #095e0f;
+}
